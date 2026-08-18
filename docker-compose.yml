@@ -24,7 +24,7 @@ x-airflow-common:
 
 services:
   kafka:
-    image: bitnami/kafka:3.7
+    image: soldevelo/kafka:3.7
     container_name: kafka
     env_file:
       - .env
@@ -46,7 +46,7 @@ services:
       - fintech_net
 
   kafka-topic-init:
-    image: bitnami/kafka:3.7
+    image: soldevelo/kafka:3.7
     container_name: kafka-topic-init
     env_file:
       - .env
